@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+ul, ol{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+}
+.container{
+    width: 1320px;
+    margin: 0 auto;
+    position: relative;
+}
+.headPart{
+    padding: 50.76px 0;
+    background-color: rgb(190, 189, 187);
+}
+.headPart img{
+    position: absolute;
+}
+.menu ul{
+    display: flex;
+    justify-content: center;
+    gap: 20.73px;
+    font-size: 25.14px;
+    line-height: 16.7px;
+    font-family: sans-serif;
+}
+.menu ul li:hover{
+    color: rgb(160, 134, 95);
+    transition: 0.4s;
+}
+.menu a{
+    position: absolute;
+    right: 200.23px;
+    top: 0px;
+    color: brown;
+    font-size: 25.14px;
+    line-height: 16.7px;
+    font-family: sans-serif;
+}
+
+
+.pgOne{
+    position: relative;
+    padding: 300.5px;
+    background-color: #F5F7FA;
+}
+.pgOne h1{
+    padding: 0 182px;
+    font-size: 44.55px;
+    font-family: sans-serif;
+    position: absolute;
+    right: 55%;
+    top: 25%;
+}
+.pgOne h1 span{
+    color: #4CAF4F;
+}
+.pgOne img{
+    position: absolute;
+    right: 450.23px;
+    top: 130px;
+}
+.pgTwo{
+    position: relative;
+    padding: 300.5px;
+    background-color: #ffffff;
+}
+.pgTwo h1{
+    color: #4D4D4D;
+    position: absolute;
+    top: 0;
+    left: 43%;
+    font-family: sans-serif;
+}
+.pgTwo h2{
+    color: #4D4D4D;
+    position: absolute;
+    top: 7%;
+    left: 38%;
+    font-family: sans-serif;
+    font-size: 15px;
+}
+
+.pgTwo span{
+    display: flex;
+    gap: 150px;
+    position: absolute;
+    top: 25%;
+    left: 34%;
+}
+.pgTwo p{
+    font-family: sans-serif;
+    font-size: 20px;
+    color: #4D4D4D;
+    font-weight: 600;
+    position: absolute;
+    left: 35%;
+    top: 45%;
+}
+.pgTwo img{
+    position: absolute;
+    top: 60%;
+    left: 10%;
+    height: auto;
+    width: 250.57px;
+}
+.pgTwo h3{
+    position: absolute;
+    font-family: sans-serif;
+    font-size: 17px;
+    color: #4D4D4D;
+    font-weight: 500;
+    top: 55%;
+    left: 16%;
+    padding: 0 341px;
+}
+.pgTwo a{
+    position: absolute;
+    color: #8d1616;
+    left: 50%;
+    top: 80%;
+    font-size: 30px;
+    font-family: sans-serif;
+    padding: 10px 30px;
+    background-color: rgb(136, 170, 170);
+}
+.pgTwo a:hover{
+    color: rgb(16, 59, 45);
+    transition: 0.4s;
+}
